@@ -9,7 +9,9 @@ author_profile: true
 
 <b>[On the Convergence of Alternating Regret Matching Algorithms](https://arxiv.org/abs/2611.02521)</b> <br>
 <b>Anh Duc Nguyen</b>, Ioannis Anagnostides, Brian Hu Zhang, Tuomas Sandholm.
-<b>In Submission</b>.
+<b>In Submission</b>. 
+
+(Supplementary: [A counterexample to average-, best-, and last-iterate convergence of Alternating Predictive Regret Matching Plus](https://github.com/duc67/Alternating-Predictive-Regret-Matching-Plus-Counterexample)).
 
 <b>[Almost Sure Convergence of Nonlinear Stochastic Approximation: An Interplay of Noise and Step Size](https://openreview.net/pdf?id=iTNB3Q9TKC)</b> <br>
 Hoang H. Nguyen, Quang Nguyen, <b>Anh Duc Nguyen</b>, Siva Theja Maguluri.
