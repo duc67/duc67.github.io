@@ -9,13 +9,9 @@ author_profile: true
 
 <b>[On the Convergence of Alternating Regret Matching Algorithms](https://arxiv.org/abs/2611.02521)</b> <br>
 <b>Anh Duc Nguyen</b>, Ioannis Anagnostides, Brian Hu Zhang, Tuomas Sandholm.
-<b>In Submission</b>. 
+<b>In Progress</b>. 
 
-(Supplementary: [A counterexample to average-, best-, and last-iterate convergence of Alternating Predictive Regret Matching Plus](https://github.com/duc67/Alternating-Predictive-Regret-Matching-Plus-Counterexample)).
-
-<b>[Almost Sure Convergence of Nonlinear Stochastic Approximation: An Interplay of Noise and Step Size](https://openreview.net/pdf?id=iTNB3Q9TKC)</b> <br>
-Hoang H. Nguyen, Quang Nguyen, <b>Anh Duc Nguyen</b>, Siva Theja Maguluri.
-<b>In Submission</b>.
+Supplementary: [A counterexample to average-, best-, and last-iterate convergence of Alternating Predictive Regret Matching Plus (Alternating PRM+)](https://github.com/duc67/Alternating-Predictive-Regret-Matching-Plus-Counterexample).
 
 # Conferences
 
@@ -30,6 +26,10 @@ Hoang H. Nguyen, Quang Nguyen, <b>Anh Duc Nguyen</b>, Siva Theja Maguluri.
 <b>[Improved Rates for Stochastic Variance-Reduced Difference-of-Convex Algorithms](https://arxiv.org/abs/2509.11657)</b> <br> 
 <b>Anh Duc Nguyen</b>, Alp Yurtsever, Suvrit Sra, Kim-Chuan Toh.
 <b>IEEE CDC 2025</b>.
+
+<b>[Almost Sure Convergence of Nonlinear Stochastic Approximation: An Interplay of Noise and Step Size](https://openreview.net/pdf?id=iTNB3Q9TKC)</b> <br>
+Hoang H. Nguyen*, Quang Nguyen*, <b>Anh Duc Nguyen</b>, Siva Theja Maguluri.
+<b>ACM SIGMETRICS 2027</b>.
 
 # Workshops
 
