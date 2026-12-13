@@ -1,44 +1,43 @@
 ---
-title: "Publications [(Google Scholar Profile)](https://scholar.google.com/citations?user=MyzRd78AAAAJ&hl=en)"
+title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-<br>
 
-# In Progress 
+## Preprints
 
-<b>[On the Convergence of Alternating Regret Matching Algorithms](https://arxiv.org/abs/2611.02521)</b> <br>
-<b>Anh Duc Nguyen</b>, Ioannis Anagnostides, Brian Hu Zhang, Tuomas Sandholm.
-<b>In Progress</b>. 
+**[On the Convergence of Alternating Regret Matching Algorithms](https://arxiv.org/abs/2611.02521)**\
+**Anh Duc Nguyen**, [Ioannis Anagnostides](https://www.andrew.cmu.edu/user/ianagnos/), [Brian Hu Zhang](https://brianhzhang.github.io/), [Tuomas Sandholm](https://www.cs.cmu.edu/~sandholm/www/).\
+*Preprint*
 
 Supplementary: [A counterexample to average-, best-, and last-iterate convergence of Alternating Predictive Regret Matching Plus (Alternating PRM+)](https://github.com/duc67/Alternating-Predictive-Regret-Matching-Plus-Counterexample).
 
-# Conferences
+## Conference Papers
 
-<b>[On Partial Optimal Transport: Revising the Infeasibility of Sinkhorn and Efficient Gradient Methods](https://arxiv.org/abs/2312.13970)</b> <br> 
-<b>Anh Duc Nguyen</b>, Tuan Dung Nguyen, Quang Minh Nguyen, Hoang H. Nguyen, Lam M. Nguyen, Kim-Chuan Toh.
-<b>AAAI 2024 Oral</b>.
+**[On Partial Optimal Transport: Revising the Infeasibility of Sinkhorn and Efficient Gradient Methods](https://ojs.aaai.org/index.php/AAAI/article/view/28648)**\
+**Anh Duc Nguyen**, [Tuan Dung Nguyen](https://joshnguyen.net/), [Quang Minh Nguyen](https://quangtdn.github.io/), [Hoang H. Nguyen](https://sites.google.com/view/hoangt1215/home-page), [Lam M. Nguyen](https://www.lamnguyen.org/), [Kim-Chuan Toh](https://blog.nus.edu.sg/mattohkc/).\
+*AAAI 2024* (**Oral**) · [arXiv](https://arxiv.org/abs/2312.13970)
 
-<b>[Layer-wise Quantization for Quantized Optimistic Dual Averaging](https://arxiv.org/abs/2505.14371)</b> <br> 
-<b>Anh Duc Nguyen</b>, Ilia Markov, Frank Zhengqing Wu, Ali Ramezani-Kebrya, Kimon Antonakopoulos, Dan Alistarh, Volkan Cevher.
-<b>ICML 2025</b>.
+**[Layer-wise Quantization for Quantized Optimistic Dual Averaging](https://proceedings.mlr.press/v267/nguyen25d.html)**\
+**Anh Duc Nguyen**, [Ilia Markov](https://ilmarkov.github.io/), [Frank Zhengqing Wu](https://scholar.google.com/citations?user=_sLSxkAAAAAJ), [Ali Ramezani-Kebrya](https://alirk.github.io/), [Kimon Antonakopoulos](https://sites.google.com/view/kimon-antonakopoulos/home), [Dan Alistarh](https://daslab.pages.ista.ac.at/), [Volkan Cevher](https://www.epfl.ch/labs/lions/people/volkan-cevher/).\
+*ICML 2025* · [arXiv](https://arxiv.org/abs/2505.14371)
 
-<b>[Improved Rates for Stochastic Variance-Reduced Difference-of-Convex Algorithms](https://arxiv.org/abs/2509.11657)</b> <br> 
-<b>Anh Duc Nguyen</b>, Alp Yurtsever, Suvrit Sra, Kim-Chuan Toh.
-<b>IEEE CDC 2025</b>.
+**[Improved Rates for Stochastic Variance-Reduced Difference-of-Convex Algorithms](https://arxiv.org/abs/2509.11657)**\
+**Anh Duc Nguyen**, [Alp Yurtsever](https://alpyurtsever.github.io/), [Suvrit Sra](https://optml.lids.mit.edu/), [Kim-Chuan Toh](https://blog.nus.edu.sg/mattohkc/).\
+*IEEE CDC 2025*
 
-<b>[Almost Sure Convergence of Nonlinear Stochastic Approximation: An Interplay of Noise and Step Size](https://arxiv.org/abs/2602.10580)</b> <br>
-Hoang H. Nguyen*, Quang Nguyen*, <b>Anh Duc Nguyen</b>, Siva Theja Maguluri.
-<b>ACM SIGMETRICS 2027</b>.
+**[Almost Sure Convergence of Nonlinear Stochastic Approximation: An Interplay of Noise and Step Size](https://arxiv.org/abs/2602.10580)**\
+[Hoang H. Nguyen](https://sites.google.com/view/hoangt1215/home-page)\*, [Quang Nguyen](https://openreview.net/profile?id=~Quang_Nguyen7)\*, **Anh Duc Nguyen**, [Siva Theja Maguluri](https://sites.google.com/site/sivatheja/).\
+*ACM SIGMETRICS 2027*
 
-# Workshops
+## Workshop Papers
 
-<b>[Almost Sure Convergence of Nonlinear Stochastic Approximation Under General Moment Condition](https://openreview.net/pdf?id=iTNB3Q9TKC)</b> <br>
-<b>Anh Duc Nguyen</b>, Quang Nguyen, Hoang H. Nguyen, Siva Theja Maguluri.
-<b>MLxOR Workshop, NeurIPS 2025</b>.
+**[Almost Sure Convergence of Nonlinear Stochastic Approximation Under General Moment Condition](https://openreview.net/forum?id=iTNB3Q9TKC)**\
+**Anh Duc Nguyen**, [Quang Nguyen](https://openreview.net/profile?id=~Quang_Nguyen7), [Hoang H. Nguyen](https://sites.google.com/view/hoangt1215/home-page), [Siva Theja Maguluri](https://sites.google.com/site/sivatheja/).\
+*MLxOR Workshop, NeurIPS 2025*
 
-<b>[Layer-wise Quantization for Distributed Variational Inequalities](https://openreview.net/pdf?id=lqBdJrwiCA)</b> <br> 
-<b>Anh Duc Nguyen</b>, Ilia Markov, Ali Ramezani-Kebrya, Kimon Antonakopoulos, Dan Alistarh, Volkan Cevher.
-<b>Machine Learning and Compression Workshop @ NeurIPS 2024</b>.
+**[Layer-wise Quantization for Distributed Variational Inequalities](https://openreview.net/forum?id=lqBdJrwiCA)**\
+**Anh Duc Nguyen**, [Ilia Markov](https://ilmarkov.github.io/), [Ali Ramezani-Kebrya](https://alirk.github.io/), [Kimon Antonakopoulos](https://sites.google.com/view/kimon-antonakopoulos/home), [Dan Alistarh](https://daslab.pages.ista.ac.at/), [Volkan Cevher](https://www.epfl.ch/labs/lions/people/volkan-cevher/).\
+*Machine Learning and Compression Workshop, NeurIPS 2024*
 
-<br>
+<small>* denotes equal contribution.</small>
